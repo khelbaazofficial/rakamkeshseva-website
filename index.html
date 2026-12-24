@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RakamkeshSeva Foundation | Serving Humanity</title>
+
+<meta name="description" content="RakamkeshSeva Foundation - Serving Humanity, Spreading Hope. Join us in making a positive difference.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#ffffff;
+    color:#172b4d;
+    line-height:1.7;
+}
+
+:root{
+    --navy:#092c59;
+    --orange:#f47b20;
+    --green:#198754;
+    --light:#f5f8fc;
+}
+
+header{
+    background:white;
+    padding:14px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:20px;
+    font-weight:bold;
+    color:var(--navy);
+}
+
+.logo{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:var(--navy);
+    color:white;
+    display:grid;
+    place-items:center;
+    font-size:15px;
+    border:3px solid var(--orange);
+}
+
+.donate{
+    display:inline-block;
+    background:var(--orange);
+    color:white;
+    padding:12px 23px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0 5px 12px #f47b2040;
+}
+
+.hero{
+    min-height:520px;
+    padding:80px 7%;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(120deg,#092c59,#174d83);
+    color:white;
+}
+
+.hero-content{
+    max-width:720px;
+}
+
+.hero h1{
+    font-size:48px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#ffb45e;
+}
+
+.hero p{
+    font-size:19px;
+    margin-bottom:28px;
+}
+
+.hero .donate{
+    background:#f47b20;
+    padding:16px 35px;
+    font-size:18px;
+}
+
+section{
+    padding:65px 7%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:32px;
+    color:var(--navy);
+    margin-bottom:18px;
+}
+
+.subtitle{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 35px;
+    color:#64748b;
+}
+
+.about{
+    text-align:center;
+    background:white;
+}
+
+.about p{
+    max-width:850px;
+    margin:auto;
+    font-size:17px;
+    color:#536276;
+}
+
+.mission{
+    background:var(--light);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+    margin-top:35px;
+}
+
+.card{
+    background:white;
+    padding:30px 22px;
+    text-align:center;
+    border-radius:16px;
+    box-shadow:0 5px 22px rgba(0,0,0,.06);
+}
+
+.card .icon{
+    font-size:38px;
+    margin-bottom:12px;
+}
+
+.card h3{
+    color:var(--navy);
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#64748b;
+}
+
+.donation{
+    text-align:center;
+    background:linear-gradient(120deg,#092c59,#174d83);
+    color:white;
+    padding:65px 20px;
+}
+
+.donation h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.donation p{
+    margin-bottom:25px;
+}
+
+.donation .donate{
+    background:#f47b20;
+    font-size:19px;
+    padding:16px 40px;
+}
+
+.gallery{
+    background:var(--light);
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.photo-placeholder{
+    height:190px;
+    border-radius:15px;
+    background:linear-gradient(135deg,#dce8f5,#b9cee7);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:var(--navy);
+    font-weight:bold;
+    padding:15px;
+}
+
+footer{
+    background:#071d38;
+    color:white;
+    text-align:center;
+    padding:35px 15px;
+}
+
+footer p{
+    margin:8px;
+    color:#d0d9e5;
+}
+
+footer a{
+    color:#ffb45e;
+    text-decoration:none;
+}
+
+@media(max-width:600px){
+
+    header{
+        padding:12px 4%;
+    }
+
+    .brand{
+        font-size:15px;
+    }
+
+    .logo{
+        width:40px;
+        height:40px;
+    }
+
+    header .donate{
+        padding:9px 13px;
+        font-size:12px;
+    }
+
+    .hero{
+        min-height:430px;
+        padding:65px 7%;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    section{
+        padding:50px 6%;
+    }
+
+    .section-title{
+        font-size:27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="brand">
+    <div class="logo">RS</div>
+    RakamkeshSeva
+</div>
+
+<a class="donate"
+href="https://razorpay.me/@rakamkeshseva"
+target="_blank">
+DONATE NOW
+</a>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+
+<div class="hero-content">
+
+<h1>
+Serving Humanity,<br>
+<span>Spreading Hope.</span>
+</h1>
+
+<p>
+Together, we can support people in need,
+spread kindness and build a better tomorrow.
+</p>
+
+<a class="donate"
+href="https://razorpay.me/@rakamkeshseva"
+target="_blank">
+❤️ DONATE NOW
+</a>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<h2 class="section-title">
+About Our Foundation
+</h2>
+
+<p>
+RakamkeshSeva Foundation believes that kindness,
+compassion and humanity can create a meaningful
+difference in society.
+
+Our mission is to encourage social responsibility,
+support people in need and inspire communities
+to work together for a better future.
+
+Every act of kindness matters.
+Together, we can spread hope and make a difference.
+</p>
+
+</section>
+
+<!-- MISSION -->
+
+<section class="mission">
+
+<h2 class="section-title">
+Our Mission & Vision
+</h2>
+
+<p class="subtitle">
+Our commitment is rooted in humanity, compassion
+and positive social change.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">❤️</div>
+<h3>Serve Humanity</h3>
+<p>
+Promote kindness, dignity and compassion
+for everyone.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🤝</div>
+<h3>Support the Needy</h3>
+<p>
+Encourage community support for people
+facing difficulties.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">📚</div>
+<h3>Promote Education</h3>
+<p>
+Support learning and opportunities
+for a brighter future.
+</p>
+</div>
+
+<div class="card">
+<div class="icon">🌱</div>
+<h3>Empower Lives</h3>
+<p>
+Inspire people to participate in
+building a better society.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- MIDDLE DONATE BUTTON -->
+
+<section class="donation">
+
+<h2>Be a Reason for Someone's Smile</h2>
+
+<p>
+Your support can help create positive change.
+Join us in our mission of humanity.
+</p>
+
+<a class="donate"
+href="https://razorpay.me/@rakamkeshseva"
+target="_blank">
+❤️ DONATE NOW
+</a>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+
+<h2 class="section-title">
+Our Commitment to Humanity
+</h2>
+
+<p class="subtitle">
+Together, let's build a caring and supportive society.
+</p>
+
+<div class="gallery-grid">
+
+<div class="photo-placeholder">
+Community Support
+</div>
+
+<div class="photo-placeholder">
+Education & Awareness
+</div>
+
+<div class="photo-placeholder">
+Helping People in Need
+</div>
+
+</div>
+
+</section>
+
+<!-- BOTTOM DONATION -->
+
+<section class="donation">
+
+<h2>Together We Can Make a Difference</h2>
+
+<p>
+Be a part of RakamkeshSeva Foundation's journey.
+Your contribution matters.
+</p>
+
+<a class="donate"
+href="https://razorpay.me/@rakamkeshseva"
+target="_blank">
+❤️ DONATE NOW
+</a>
+
+</section>
+
+<footer>
+
+<h2>RakamkeshSeva Foundation</h2>
+
+<p>Serve • Support • Empower</p>
+
+<p>Serving Humanity, Spreading Hope.</p>
+
+<p>
+Contact:
+<a href="mailto:contact@rakamkeshseva.org">
+Email Us
+</a>
+</p>
+
+<p>
+© 2026 RakamkeshSeva Foundation.
+All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
