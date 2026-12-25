@@ -31,6 +31,8 @@ body{
     line-height:1.7;
 }
 
+/* HEADER */
+
 header{
     position:sticky;
     top:0;
@@ -39,7 +41,7 @@ header{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    padding:14px 5%;
+    padding:12px 5%;
     box-shadow:0 3px 15px rgba(0,0,0,.08);
 }
 
@@ -62,19 +64,23 @@ header{
 
 .donate{
     display:inline-block;
-    background:var(--green);
+    background:var(--orange);
     color:white;
-    padding:13px 24px;
-    border-radius:30px;
+    padding:16px 29px;
+    border-radius:35px;
     text-decoration:none;
     font-weight:bold;
+    font-size:16px;
+    box-shadow:0 4px 12px rgba(244,123,32,.22);
+    transition:.3s;
 }
 
 .donate:hover{
-    background:#05612e;
+    background:#dc6814;
+    transform:translateY(-2px);
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero{
     background:linear-gradient(135deg,#0c3c2c,#087b3b);
@@ -104,16 +110,10 @@ header{
 
 .hero-content p{
     font-size:19px;
-    margin-bottom:30px;
+    margin-bottom:10px;
 }
 
-.hero .donate{
-    background:var(--orange);
-    font-size:20px;
-    padding:17px 35px;
-}
-
-/* HERO SLIDER */
+/* SLIDER */
 
 .hero-slider{
     width:48%;
@@ -281,7 +281,7 @@ section{
     color:#667085;
 }
 
-/* DONATION */
+/* DONATION SECTION */
 
 .donation{
     text-align:center;
@@ -305,11 +305,130 @@ section{
     padding:18px 40px;
 }
 
-/* BOTTOM DONATION */
+/* DONATION HIGHLIGHT */
+
+.donation-highlight{
+    background:#f1f8f3;
+    text-align:center;
+}
+
+.donation-intro{
+    max-width:900px;
+    margin:0 auto 35px;
+    background:white;
+    padding:28px;
+    border-radius:20px;
+    border-left:6px solid var(--orange);
+    box-shadow:0 5px 22px rgba(0,0,0,.06);
+}
+
+.donation-intro h3{
+    color:var(--green);
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.donation-intro p{
+    font-size:17px;
+    color:#475467;
+    margin-bottom:10px;
+}
+
+.amount-title{
+    color:var(--dark);
+    font-size:24px;
+    margin:35px 0 20px;
+}
+
+.amount-grid{
+    max-width:850px;
+    margin:0 auto 35px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:14px;
+}
+
+.amount{
+    display:block;
+    background:white;
+    color:var(--green);
+    border:2px solid #d6e9dc;
+    border-radius:14px;
+    padding:17px 8px;
+    font-size:20px;
+    font-weight:bold;
+    box-shadow:0 4px 12px rgba(0,0,0,.04);
+}
+
+.amount:hover{
+    border-color:var(--orange);
+    color:var(--orange);
+}
+
+.help-title{
+    color:var(--dark);
+    font-size:26px;
+    margin:35px 0 22px;
+}
+
+.help-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.help-card{
+    background:white;
+    padding:25px 15px;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,.05);
+    border-bottom:4px solid var(--green);
+}
+
+.help-card .icon{
+    font-size:38px;
+    margin-bottom:8px;
+}
+
+.help-card h3{
+    color:var(--green);
+    font-size:19px;
+    margin-bottom:5px;
+}
+
+.help-card p{
+    font-size:14px;
+    color:#667085;
+}
+
+.donation-appeal{
+    max-width:900px;
+    margin:40px auto 0;
+    padding:28px;
+    background:#fff5eb;
+    border-radius:20px;
+    border:1px solid #ffdfc2;
+}
+
+.donation-appeal h3{
+    color:#b9530c;
+    font-size:23px;
+    margin-bottom:10px;
+}
+
+.donation-appeal p{
+    color:#475467;
+    font-size:16px;
+    margin-bottom:10px;
+}
+    /* THANK YOU SECTION */
 
 .bottom-donation{
     text-align:center;
-    background:#f1f8f3;
+    background:white;
+    padding:65px 7%;
 }
 
 .bottom-donation h2{
@@ -319,7 +438,21 @@ section{
 }
 
 .bottom-donation p{
-    margin-bottom:25px;
+    max-width:850px;
+    margin:0 auto 15px;
+    font-size:18px;
+    color:#667085;
+}
+
+.thank-you{
+    display:inline-block;
+    margin-top:20px;
+    background:var(--light);
+    border:2px solid #d6e9dc;
+    color:var(--green);
+    border-radius:18px;
+    padding:20px 30px;
+    font-weight:bold;
     font-size:18px;
 }
 
@@ -341,8 +474,6 @@ footer p{
     color:#d2e3d8;
     margin:10px 0;
 }
-
-/* SOCIAL MEDIA */
 
 .social{
     display:flex;
@@ -409,7 +540,6 @@ footer p{
 
     .slider img{
         height:380px;
-        object-fit:contain;
     }
 
     .mission-grid{
@@ -422,12 +552,12 @@ footer p{
 @media(max-width:550px){
 
     header{
-        padding:12px 4%;
+        padding:10px 4%;
     }
 
     .brand{
-        font-size:16px;
-        gap:8px;
+        font-size:15px;
+        gap:7px;
     }
 
     .logo{
@@ -436,12 +566,12 @@ footer p{
     }
 
     header .donate{
-        padding:11px 14px;
+        padding:13px 15px;
         font-size:12px;
     }
 
     .hero{
-        padding:50px 5%;
+        padding:45px 5%;
     }
 
     .hero h1{
@@ -486,8 +616,39 @@ footer p{
         font-size:30px;
     }
 
+    .amount-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:12px;
+    }
+
+    .amount{
+        font-size:18px;
+        padding:14px 5px;
+    }
+
+    .help-grid{
+        grid-template-columns:1fr;
+    }
+
+    .donation-intro{
+        padding:20px;
+    }
+
+    .donation-intro h3{
+        font-size:21px;
+    }
+
+    .donation-appeal{
+        padding:20px;
+    }
+
     .bottom-donation h2{
         font-size:28px;
+    }
+
+    .thank-you{
+        font-size:16px;
+        padding:18px;
     }
 }
 
@@ -507,14 +668,15 @@ footer p{
 
     <a class="donate"
        href="https://rzp.io/rzp/donate-rakamkeshseva"
-       target="_blank">
+       target="_blank"
+       rel="noopener">
         DONATE NOW
     </a>
 
 </header>
 
 
-<!-- HERO SECTION WITH SLIDER -->
+<!-- HERO AND PHOTO SLIDER -->
 
 <div class="hero">
 
@@ -530,14 +692,7 @@ footer p{
             spread kindness and build a better tomorrow.
         </p>
 
-        <a class="donate"
-           href="https://rzp.io/rzp/donate-rakamkeshseva"
-           target="_blank">
-            DONATE NOW
-        </a>
-
     </div>
-
 
     <div class="hero-slider">
 
@@ -550,8 +705,8 @@ footer p{
         <div class="slider" id="photoSlider">
 
             <img id="slideImage"
-                 src="slider-first.png"
-                 alt="Rakamkesh Seva Foundation">
+                 src="1.png.png"
+                 alt="Rakamkesh Seva Foundation humanitarian activities">
 
         </div>
 
@@ -601,33 +756,25 @@ footer p{
         <div class="mission-card">
             <div class="icon">❤️</div>
             <h3>Serve Humanity</h3>
-            <p>
-                Promote kindness, dignity and compassion for everyone.
-            </p>
+            <p>Promote kindness, dignity and compassion for everyone.</p>
         </div>
 
         <div class="mission-card">
             <div class="icon">🤝</div>
             <h3>Support the Needy</h3>
-            <p>
-                Encourage community support for people facing difficulties.
-            </p>
+            <p>Encourage community support for people facing difficulties.</p>
         </div>
 
         <div class="mission-card">
             <div class="icon">📚</div>
             <h3>Promote Education</h3>
-            <p>
-                Support learning and opportunities for a brighter future.
-            </p>
+            <p>Support learning and opportunities for a brighter future.</p>
         </div>
 
         <div class="mission-card">
             <div class="icon">🌱</div>
             <h3>Empower Lives</h3>
-            <p>
-                Inspire people to participate in building a better society.
-            </p>
+            <p>Inspire people to participate in building a better society.</p>
         </div>
 
     </div>
@@ -639,9 +786,7 @@ footer p{
 
 <section class="impact">
 
-    <h2 class="section-title">
-        Our Impact
-    </h2>
+    <h2 class="section-title">Our Impact</h2>
 
     <p class="subtitle">
         Every contribution can become a reason for someone's smile.
@@ -652,23 +797,17 @@ footer p{
 
         <div class="impact-box">
             <h3>Community</h3>
-            <p>
-                People coming together to help others
-            </p>
+            <p>People coming together to help others</p>
         </div>
 
         <div class="impact-box">
             <h3>Humanity</h3>
-            <p>
-                Spreading kindness and compassion
-            </p>
+            <p>Spreading kindness and compassion</p>
         </div>
 
         <div class="impact-box">
             <h3>Hope</h3>
-            <p>
-                Working towards a better tomorrow
-            </p>
+            <p>Working towards a better tomorrow</p>
         </div>
 
     </div>
@@ -680,9 +819,7 @@ footer p{
 
 <section class="donation">
 
-    <h2>
-        Together We Can Make a Difference
-    </h2>
+    <h2>Together We Can Make a Difference</h2>
 
     <p>
         Be a part of Rakamkesh Seva Foundation's journey.
@@ -691,31 +828,154 @@ footer p{
 
     <a class="donate"
        href="https://rzp.io/rzp/donate-rakamkeshseva"
-       target="_blank">
+       target="_blank"
+       rel="noopener">
         DONATE NOW
     </a>
 
 </section>
 
 
-<!-- BOTTOM DONATION -->
+<!-- BILINGUAL DONATION HIGHLIGHT -->
+
+<section class="donation-highlight">
+
+    <h2 class="section-title">
+        Your Small Donation, Someone's Big Hope
+    </h2>
+
+    <p class="subtitle">
+        आपका छोटा सा दान किसी जरूरतमंद के जीवन में बड़ी उम्मीद जगा सकता है।
+    </p>
+
+    <div class="donation-intro">
+
+        <h3>आपका सहयोग किसी के लिए बहुत महत्वपूर्ण हो सकता है</h3>
+
+        <p>
+            आपका दान गरीब, दृष्टिबाधित, दिव्यांग और अन्य जरूरतमंद
+            लोगों के लिए भोजन, सर्दियों में कंबल, दवाइयाँ और
+            पीने के पानी जैसी आवश्यक सुविधाएँ उपलब्ध कराने में मदद कर सकता है।
+        </p>
+
+        <h3>Your Contribution Can Make a Real Difference</h3>
+
+        <p>
+            Your donation can help provide food, winter blankets,
+            medicines and drinking water to poor, visually impaired,
+            persons with disabilities and other people in need.
+        </p>
+
+    </div>
+
+    <h3 class="amount-title">
+        अपनी हैसियत के अनुसार सहयोग करें | Choose Your Contribution
+    </h3>
+
+    <div class="amount-grid">
+
+        <div class="amount">₹11</div>
+        <div class="amount">₹21</div>
+        <div class="amount">₹51</div>
+        <div class="amount">₹101</div>
+        <div class="amount">₹151</div>
+        <div class="amount">₹251</div>
+        <div class="amount">₹501</div>
+        <div class="amount">₹1,111</div>
+        <div class="amount">₹2,100</div>
+        <div class="amount">₹5,100</div>
+
+    </div>
+
+    <h3 class="help-title">
+        आपके सहयोग से होने वाले सेवा कार्य
+    </h3>
+
+    <div class="help-grid">
+
+        <div class="help-card">
+            <div class="icon">🧥</div>
+            <h3>सर्दियों में कंबल</h3>
+            <p>Winter Blankets for People in Need</p>
+        </div>
+
+        <div class="help-card">
+            <div class="icon">🍲</div>
+            <h3>भोजन सहायता</h3>
+            <p>Food Support for Needy Families</p>
+        </div>
+
+        <div class="help-card">
+            <div class="icon">💊</div>
+            <h3>दवाइयाँ</h3>
+            <p>Essential Medicines and Health Support</p>
+        </div>
+
+        <div class="help-card">
+            <div class="icon">💧</div>
+            <h3>पीने का पानी</h3>
+            <p>Safe Drinking Water and Water Bottles</p>
+        </div>
+
+        <div class="help-card">
+            <div class="icon">🤝</div>
+            <h3>गरीब जरूरतमंदों की सहायता</h3>
+            <p>Support for Poor and Needy People</p>
+        </div>
+
+        <div class="help-card">
+            <div class="icon">❤️</div>
+            <h3>दिव्यांग एवं दृष्टिबाधित सहायता</h3>
+            <p>Care and Support for Persons with Disabilities</p>
+        </div>
+
+    </div>
+
+    <div class="donation-appeal">
+
+        <h3>आइए, मानवता की इस मुहिम में साथ जुड़ें।</h3>
+
+        <p>
+            हमारी छोटी सी टीम अपनी क्षमता के अनुसार जरूरतमंद लोगों तक
+            सहायता पहुँचाने का प्रयास करती है। आपका सहयोग इस सेवा
+            कार्य को आगे बढ़ाने में मदद कर सकता है।
+        </p>
+
+        <h3>Join Us in Serving Humanity</h3>
+
+        <p>
+            Our small team works to reach people in need with essential
+            support. Your contribution can help us continue and expand
+            these humanitarian efforts.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- THANK YOU SECTION -->
 
 <section class="bottom-donation">
 
-    <h2>
-        Be a Reason for Someone's Smile
-    </h2>
+    <h2>Be a Reason for Someone's Smile</h2>
 
     <p>
-        Your support can help create positive change.
-        Join us in our mission of humanity.
+        आपका दिया हुआ सहयोग किसी जरूरतमंद के चेहरे पर मुस्कान ला सकता है।
+        मानवता की इस छोटी सी कोशिश में साथ देने के लिए आपका दिल से धन्यवाद।
     </p>
 
-    <a class="donate"
-       href="https://rzp.io/rzp/donate-rakamkeshseva"
-       target="_blank">
-        DONATE NOW
-    </a>
+    <p>
+        Your kindness can bring a smile to someone's face.
+        Thank you from the bottom of our hearts for supporting
+        our small effort to serve humanity.
+    </p>
+
+    <div class="thank-you">
+        🙏 आपकी मानवता और सहयोग को हमारा बहुत-बहुत धन्यवाद।
+        <br>
+        Thank You for Your Kindness and Support. ❤️
+    </div>
 
 </section>
 
@@ -732,28 +992,16 @@ footer p{
 
     <div class="social">
 
-        <a class="social-icon"
-           href="#"
-           aria-label="Facebook">
-
+        <a class="social-icon" href="#" aria-label="Facebook">
             <img src="facebook.png.webp" alt="Facebook">
-
         </a>
 
-        <a class="social-icon"
-           href="#"
-           aria-label="WhatsApp">
-
+        <a class="social-icon" href="#" aria-label="WhatsApp">
             <img src="whatsapp.png.webp" alt="WhatsApp">
-
         </a>
 
-        <a class="social-icon"
-           href="#"
-           aria-label="Instagram">
-
+        <a class="social-icon" href="#" aria-label="Instagram">
             <img src="instagram.png.png" alt="Instagram">
-
         </a>
 
     </div>
@@ -778,24 +1026,17 @@ footer p{
 <script>
 
 const photos = [
-
-    "slider-first.png",
-
-    "IMG_20261225_191059.jpg",
-    "IMG_20261225_191112.jpg",
-
-    "file_00000000060c9211a0b062c82467d988.png",
-    "file_0000000034489211bd322af9150f3888.png",
-    "file_000000005c3c92118de5490b5379d9b4.png",
-    "file_0000000089109211b1263e143332b318.png",
-    "file_00000000a794921190c3dba3b02f9c2d.png",
-    "file_00000000c02492118e5d029d816461c4.png",
-    "file_00000000c19492119b040c95d54bf810.png",
-    "file_00000000c5bc9211a8694924800b9acd.png",
-    "file_00000000deec92119623e440789b0854.png",
-    "file_00000000f5e09211b14cd760dae0874b.png",
-    "file_00000000f9849211870169377ddad729.png"
-
+    "1.png.png",
+    "2.png.png",
+    "3.png.png",
+    "4.png.png",
+    "5.png.png",
+    "6.png.png",
+    "7.png.png",
+    "8.png.png",
+    "9.png.png",
+    "10.png.png",
+    "11.png.png"
 ];
 
 let currentSlide = 0;
@@ -804,7 +1045,6 @@ let slideTimer;
 const slideImage = document.getElementById("slideImage");
 const dotsContainer = document.getElementById("sliderDots");
 const slider = document.getElementById("photoSlider");
-
 
 /* CREATE DOTS */
 
@@ -828,9 +1068,7 @@ photos.forEach((photo,index)=>{
 
 });
 
-
 const dots = dotsContainer.querySelectorAll("button");
-
 
 /* SHOW SLIDE */
 
@@ -858,7 +1096,6 @@ function showSlide(index){
 
 }
 
-
 /* NEXT SLIDE */
 
 function nextSlide(){
@@ -870,7 +1107,6 @@ function nextSlide(){
 
 }
 
-
 /* AUTO SLIDER */
 
 function restartTimer(){
@@ -879,13 +1115,12 @@ function restartTimer(){
 
     slideTimer = setInterval(
         nextSlide,
-        2800
+        3500
     );
 
 }
 
-
-/* PAUSE ON DESKTOP HOVER */
+/* PAUSE ON HOVER */
 
 slider.addEventListener("mouseenter",()=>{
 
@@ -899,7 +1134,6 @@ slider.addEventListener("mouseleave",()=>{
 
 });
 
-
 /* MOBILE SWIPE */
 
 let touchStartX = 0;
@@ -910,7 +1144,6 @@ slider.addEventListener("touchstart",(event)=>{
         event.changedTouches[0].screenX;
 
 },{passive:true});
-
 
 slider.addEventListener("touchend",(event)=>{
 
@@ -940,7 +1173,6 @@ slider.addEventListener("touchend",(event)=>{
     }
 
 },{passive:true});
-
 
 /* START */
 
