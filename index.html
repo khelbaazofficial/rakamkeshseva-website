@@ -37,12 +37,12 @@ header{
     position:sticky;
     top:0;
     z-index:1000;
-    background:white;
+    background:#17212b;
     display:flex;
     justify-content:space-between;
     align-items:center;
     padding:12px 5%;
-    box-shadow:0 3px 15px rgba(0,0,0,.08);
+    box-shadow:0 4px 15px rgba(0,0,0,.20);
 }
 
 .brand{
@@ -51,7 +51,7 @@ header{
     gap:12px;
     font-size:21px;
     font-weight:bold;
-    color:var(--dark);
+    color:white;
 }
 
 .logo{
@@ -299,12 +299,6 @@ section{
     margin-bottom:30px;
 }
 
-.donation .donate{
-    background:var(--orange);
-    font-size:21px;
-    padding:18px 40px;
-}
-
 /* DONATION HIGHLIGHT */
 
 .donation-highlight{
@@ -342,7 +336,7 @@ section{
 
 .amount-grid{
     max-width:850px;
-    margin:0 auto 35px;
+    margin:0 auto;
     display:grid;
     grid-template-columns:repeat(5,1fr);
     gap:14px;
@@ -364,6 +358,20 @@ section{
     border-color:var(--orange);
     color:var(--orange);
 }
+
+/* DONATION BUTTON BELOW AMOUNTS */
+
+.amount-donate{
+    text-align:center;
+    margin:35px auto 55px;
+}
+
+.amount-donate .donate{
+    font-size:21px;
+    padding:18px 45px;
+}
+
+/* HELP CARDS */
 
 .help-title{
     color:var(--dark);
@@ -566,8 +574,8 @@ footer p{
     }
 
     header .donate{
-        padding:13px 15px;
-        font-size:12px;
+        padding:14px 17px;
+        font-size:13px;
     }
 
     .hero{
@@ -624,6 +632,15 @@ footer p{
     .amount{
         font-size:18px;
         padding:14px 5px;
+    }
+
+    .amount-donate{
+        margin:30px auto 45px;
+    }
+
+    .amount-donate .donate{
+        font-size:19px;
+        padding:16px 35px;
     }
 
     .help-grid{
@@ -815,7 +832,7 @@ footer p{
 </section>
 
 
-<!-- DONATION -->
+<!-- DONATION SECTION -->
 
 <section class="donation">
 
@@ -825,13 +842,6 @@ footer p{
         Be a part of Rakamkesh Seva Foundation's journey.
         Your contribution matters.
     </p>
-
-    <a class="donate"
-       href="https://rzp.io/rzp/donate-rakamkeshseva"
-       target="_blank"
-       rel="noopener">
-        DONATE NOW
-    </a>
 
 </section>
 
@@ -869,7 +879,8 @@ footer p{
     </div>
 
     <h3 class="amount-title">
-        अपनी हैसियत के अनुसार सहयोग करें | Choose Your Contribution
+        अपनी हैसियत के अनुसार सहयोग करें |
+        Choose Your Contribution
     </h3>
 
     <div class="amount-grid">
@@ -884,6 +895,19 @@ footer p{
         <div class="amount">₹1,111</div>
         <div class="amount">₹2,100</div>
         <div class="amount">₹5,100</div>
+
+    </div>
+
+    <!-- DONATE BUTTON BELOW AMOUNTS -->
+
+    <div class="amount-donate">
+
+        <a class="donate"
+           href="https://rzp.io/rzp/donate-rakamkeshseva"
+           target="_blank"
+           rel="noopener">
+            ❤️ DONATE NOW
+        </a>
 
     </div>
 
